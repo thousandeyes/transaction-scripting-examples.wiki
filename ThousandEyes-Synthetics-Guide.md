@@ -35,9 +35,11 @@ To be successful, it’s important to understand how it works at a high level.
 **console.log**
 * You can use console.log statements to help debug, such as by printing the current line number
 * e.g. console.log(“Line 7”)
+
 **driver.sleep**
 * driver.sleep can be useful to slow down script execution when debugging, or if you want to sit at one step for a long time (to inspect elements etc).
 * e.g. await driver.sleep(5 * 1000); // wait for 5 seconds
+
 **driver.takeScreenshot**
 * Taking a screenshot to track progress can be useful to ensure the page visually matches what you were intending to see
 
