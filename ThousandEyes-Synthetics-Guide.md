@@ -51,7 +51,6 @@ To be successful, it’s important to understand how it works at a high level.
   * Approach 1: Use a chrome extension that does this
   * Approach 2: Look in chrome devtools for some unique identifier, and manually test with document.querySelectorAll
   * Approach 3: Open chrome devtools, right click -> copy selector (this will often produce less readable/more brittle selectors)
-
 * What makes a good selector? In order of priority:
   * #id
   * [attr=”value”] (for known, human readable attributes)
