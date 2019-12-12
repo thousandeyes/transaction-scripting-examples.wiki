@@ -127,7 +127,7 @@ _Element Obscured/Clicking Element Center_
 _Global/Localization problems_
  * Problem: sometimes the content of an application will change based on locale, which can cause certain selectors to fail
 * Example: my script selects a link based on its text. This works fine in the US. However, an agent running in Japan gets routed to the Japanese localization of the website, so the text no longer matches.
-* To fix
+* To fix:
   * Modify the script so that it will select based on something that’s consistent between different locales. Usually non-user visible attributes, such as class names, will be consistent.
 
 ### My script works in the recorder, but fails in the app. Why?
@@ -155,7 +155,7 @@ _Time Sensitive/Stateful applications_
 * Examples
   * Delta airlines has seats available for a flight next week. Those seats sell out after a few days, so my script no longer works.
   * Amazon has a new sale going on, so the front page contains different items. Now my script that depended on the old item ids is no longer working.
-* To fix
+* To fix:
   * Modify the script so that it will select based on something that’s consistent between page loads.
   * Use conditional logic to ensure edge cases are handled in the event an item is sold out, etc.
 
@@ -165,7 +165,7 @@ _Application code is changed_
   * My company just went through a redesign of our corporate page, and now the corporate page transaction script no longer works.
   * I have a selector .someClass that used to match <div class=”someClass”></div>. A developer made a code change to that element so it now shows as <div class=”someOtherClass”></div>.
   * I have a selector span > div that used to match the first div nested in a span element. The developer later changes the span to a div. Now I need to use div > div to get the same effect
-* To fix
+* To fix:
   * Update the broken selector to a new, working one. Follow best practices so that this new selector is less likely to break upon further development changes.
 
 For further reading: https://selenium.dev/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebDriver.html
